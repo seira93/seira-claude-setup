@@ -1,0 +1,14 @@
+# Python scripts with sensitive data
+create_slides.py
+create_pdf.py
+
+# Generated files
+presentation.html
+*.pdf
+
+# OAuth / credentials
+*.token.json
+client_secret*.json
+
+# OS
+.DS_Store
